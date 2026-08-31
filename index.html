@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evan Rodgers — Researcher &amp; ML Engineer</title>
+  <meta name="description" content="Portfolio of Evan Rodgers, a researcher and ML engineer building clinical data pipelines, LLM tools, and biosignal projects at UCSF.">
+  <link rel="canonical" href="https://internetevan.github.io/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Evan Rodgers">
+  <meta property="og:title" content="Evan Rodgers — Researcher & ML Engineer">
+  <meta property="og:description" content="Portfolio of Evan Rodgers, a researcher and ML engineer building clinical data pipelines, LLM tools, and biosignal projects at UCSF.">
+  <meta property="og:url" content="https://internetevan.github.io/">
+  <meta property="og:image" content="https://internetevan.github.io/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <nav class="site-nav" aria-label="Section navigation">
+    <a class="site-nav__brand mono" href="#hero">Evan Rodgers</a>
+    <ul class="site-nav__links">
+      <li><a class="mono" href="#ucsf-research">UCSF Research</a></li>
+      <li><a class="mono" href="#insights">INSIGHTS</a></li>
+      <li><a class="mono" href="#neurolit-agent">NeuroLit Agent</a></li>
+      <li><a class="mono" href="#biosignal-recovery">Biosignal</a></li>
+    </ul>
+  </nav>
+
+  <section id="hero">
+    <div class="hero__inner">
+
+      <!--
+        Biosignal waveform.
+        Two identical PQRST (heartbeat-style) traces sit side by side inside an
+        800x200 viewBox, each trace 400 units wide. The <g> wrapping them is
+        animated with a CSS transform that slides it left by exactly one
+        trace-width (400px, read as user units against this SVG's viewBox).
+        Because the second trace is a duplicate of the first, the moment it
+        finishes sliding into the first trace's old position the loop resets
+        with zero visible seam. preserveAspectRatio="none" lets it stretch to
+        fill whatever width the layout gives it while the CSS keyframes stay
+        anchored to the 400-unit viewBox math, so the loop stays seamless at
+        any size.
+      -->
+      <div class="hero__waveform" aria-hidden="true">
+        <svg
+          class="waveform"
+          viewBox="0 0 800 200"
+          preserveAspectRatio="none"
+          focusable="false"
+        >
+          <!-- Slides -400 (one trace-width) to the left, then repeats. -->
+          <g class="waveform__track">
+            <path
+              class="waveform__trace"
+              vector-effect="non-scaling-stroke"
+              d="M0,100 L15,100 L22,88 L29,100 L45,100 L50,108 L56,20 L62,140 L68,100 L85,100 L100,75 L115,100 L200,100
+                 L215,100 L222,88 L229,100 L245,100 L250,108 L256,20 L262,140 L268,100 L285,100 L300,75 L315,100 L400,100"
+            />
+            <path
+              class="waveform__trace"
+              vector-effect="non-scaling-stroke"
+              transform="translate(400,0)"
+              d="M0,100 L15,100 L22,88 L29,100 L45,100 L50,108 L56,20 L62,140 L68,100 L85,100 L100,75 L115,100 L200,100
+                 L215,100 L222,88 L229,100 L245,100 L250,108 L256,20 L262,140 L268,100 L285,100 L300,75 L315,100 L400,100"
+            />
+          </g>
+
+          <!-- Static fallback shown instead of the trace when prefers-reduced-motion is set. -->
+          <line class="waveform__static" x1="0" y1="100" x2="800" y2="100" vector-effect="non-scaling-stroke" />
+        </svg>
+      </div>
+
+      <div class="hero__intro">
+        <h1 class="hero__name">Evan Rodgers</h1>
+        <p class="hero__role mono">Researcher &amp; ML Engineer</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="ucsf-research" aria-label="UCSF research experience">
+    <header class="section__header">
+      <p class="section__eyebrow mono">UCSF Research</p>
+      <h2 class="section__heading">Kornblith Lab / Emergency Data Lab</h2>
+    </header>
+    <p class="section__body">
+      I build and maintain Python data pipelines against UCSF's clinical data warehouse,
+      authoring modules for specific clinical data types alongside a two-engineer team on
+      a shared Git workflow. I'm also developing the project infrastructure for an
+      LLM-based clinical transfer-summary benchmark &mdash; including a consensus rubric
+      that defines evaluation criteria across reviewers &mdash; and mapped the organization
+      of large-scale clinical datasets to structure data ingestion and keep downstream
+      model evaluation reproducible.
+    </p>
+  </section>
+
+  <section id="insights" aria-label="INSIGHTS project">
+    <h2></h2>
+  </section>
+
+  <section id="neurolit-agent" aria-label="NeuroLit Agent project">
+    <h2></h2>
+  </section>
+
+  <section id="biosignal-recovery" aria-label="Biosignal and recovery project">
+    <h2></h2>
+  </section>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
